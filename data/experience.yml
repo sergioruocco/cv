@@ -87,12 +87,14 @@
   tags: [academic, industry, consulting]
 
 - period: "2002 – 2004"
-  role: "Linux Kernel Engineer"
+  role: "Linux Kernel Engineer (consultant)"
   org: "Comerson s.r.l., Milan"
   location: "Italy"
   summary: >-
-    Smart video camera with TCP/IP support — at a time when other digital
-    webcams were serial or USB.
+    Placed as a consultant through a technology-transfer project of the
+    Università degli Studi di Milano and Consorzio Milano Ricerche that helped
+    Milan SMEs develop new technology. Smart video camera with TCP/IP support —
+    at a time when other digital webcams were serial or USB.
   highlights:
     - "Wrote the Linux device driver and network interfacing for NetCom, a custom wavelet-based real-time video acquisition and compression board; the product shipped and remained on sale for years."
   tags: [industry, consulting]
