@@ -3,8 +3,8 @@
 
 short: >-
   Dr. Sergio Ruocco is a Senior Software Engineer at EMASS, an NTU/A*STAR
-  spin-off in Singapore, where he builds the full software stack (from the development boards'
-  boot-agent firmware to the SDK), the CI/CD
+  spin-off in Singapore, where he builds the full software stack (device drivers, RTOS,
+  SDK and toolchains), the CI/CD
   build and test pipeline, and the IT/DevOps infrastructure for ECS-DoT, an
   ultra-low-power AI SoC with a RISC-V core and dedicated hardware
   accelerators, used by the EMASS engineering team and its customers. He planned the Zephyr
@@ -31,8 +31,8 @@ academic: >-
   toolchains for non-volatile memory, storage systems, RISC-V
   platforms and AI accelerators, including the port of MbedOS and Linux device
   drivers to the ECS-DoT SoC and its AI accelerator. He is currently a
-  Senior Software Engineer at EMASS, building the full software stack (from the development boards'
-  boot-agent firmware to the SDK), the
+  Senior Software Engineer at EMASS, building the full software stack (device drivers, RTOS,
+  SDK and toolchains), the
   CI/CD build and test pipeline, and the IT/DevOps infrastructure for the
   ECS-DoT ultra-low-power AI SoC used by the EMASS engineering team and its
   customers; he planned its Zephyr RTOS port and delivered it with a newly formed
@@ -45,8 +45,7 @@ industry: >-
   systems, compilers and embedded platforms. Dr. Ruocco is currently a Senior
   Software Engineer at EMASS, where he builds the bare-metal SDK and runtime, the
   Zephyr RTOS port (which he planned and delivered with a newly formed team he
-  mentored), the Raspberry Pi Pico 2 boot-agent firmware of its development
-  boards, the CI/CD build and test pipeline, and the
+  mentored), the CI/CD build and test pipeline, and the
   IT/DevOps infrastructure for the ECS-DoT ultra-low-power RISC-V AI SoC, used
   by the EMASS engineering team and its customers. This work began at NTU
   (2024–2025), where as a Research Fellow he kept the ECS-DoT system software
