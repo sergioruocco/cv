@@ -169,10 +169,11 @@
   title: "GCC backend for a custom 16-bit microcontroller"
   context: "Numonyx (acquired by Micron in 2010) · Università di Milano-Bicocca"
   description: >-
-    Ported GCC to a custom microcontroller managing embedded NAND/NOR phase-change
-    memories under hard real-time and security constraints. Designed the new backend
-    around a processor not meant to run C: 16-bit addressable units (no 8-bit
-    bytes), a 16-level hardware stack and missing ALU primitives.
+    Ported GCC to the custom microcontroller managing embedded NAND/NOR phase-change
+    memories, so that their firmware could run cryptographic algorithms written in
+    C. Designed the new backend around a processor not meant to run C: 16-bit
+    addressable units (no 8-bit bytes), a 16-level hardware stack and missing ALU
+    primitives.
   impact: >-
     Delivered under a Numonyx R&D contract; the compiler supported devices
     deployed in high volume.
