@@ -293,9 +293,10 @@ CERN OpenLab and an invited talk at CERN OpenLab 2015.</p>
 di Milano-Bicocca</em></p>
 <p>Ported GCC to a custom 16-bit microcontroller managing embedded
 NAND/NOR phase-change memories under hard real-time and security
-constraints. The processor was not designed to run C (16-bit instead of
-8-bit machine words, a 16-level hardware stack, missing ALU primitives);
-the new backend was designed around these limitations.</p>
+constraints. The processor was not designed to run C: memory was
+addressed in 16-bit units, with no 8-bit bytes, the hardware stack had
+16 levels and some ALU primitives were missing. The new backend was
+designed around these limitations.</p>
 <p><strong>Impact:</strong> Delivered under a Numonyx R&amp;D contract;
 the compiler supported devices deployed in high volume.</p>
 <p><strong>Non-volatile memory performance and Android boot
@@ -381,6 +382,6 @@ graded.</p>
 <em>Università degli Studi di Milano, Italy — 110/110 cum laude</em></p>
 <p>Thesis: <em>HyperReal: a paradigm for the design and synthesis of
 hard real-time control systems</em>.</p>
-<p class="stamp">Updated 25 December 2026 · git 69aabad</p>
+<p class="stamp">Updated 25 December 2026 · git fbe326b</p>
 </body>
 </html>
