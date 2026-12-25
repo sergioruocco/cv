@@ -52,7 +52,7 @@ industry: >-
   going between A*STAR I²R and EMASS, developing the first bare-metal SDK and
   its SPI and camera drivers and isolating hardware bugs in the SoC's SPI
   peripheral. He has a track
-  record of taking poorly documented hardware and turning it into working systems: a GCC
+  record of turning difficult hardware into working systems: a GCC
   backend, Linux kernel and driver code, RTOS ports, board-support packages and
   performance-analysis tools. He is comfortable from board bring-up and JTAG to
   kernel memory management and compiler internals, and has led industry projects

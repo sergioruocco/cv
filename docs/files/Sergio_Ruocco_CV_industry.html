@@ -257,9 +257,8 @@ low-power mode and 80% with the clock stopped.</p>
 acceleration</em></p>
 <p>Ported the ARM MbedOS 5.12.4 RTOS and its SDK to the ECS-DoT SoC,
 covering a different CPU core, instruction set, peripherals, memory map
-and I/O devices. Both the original and the target platforms were poorly
-documented and buggy, so the work was a complex trial-and-error effort
-with the GCC toolchain and GDB.</p>
+and I/O devices. Both the RTOS source code and the SoC were sparsely
+documented, so the port required extensive debugging with GDB.</p>
 <p><strong>Impact:</strong> Delivered a working RTOS port and
 board-support package; technology disclosure SWIP-PMEP-2022-31, licensed
 to EMASS Pte Ltd.</p>
@@ -294,9 +293,10 @@ CERN OpenLab and an invited talk at CERN OpenLab 2015.</p>
 di Milano-Bicocca</em></p>
 <p>Ported the GNU GCC C compiler to a custom, non-standard 16-bit
 microcontroller managing embedded NAND/NOR phase-change memories under
-hard real-time constraints and security requirements. The target was
-poorly documented, requiring a new backend and extensive debugging with
-GDB.</p>
+hard real-time constraints and security requirements. The processor was
+not designed to run C: it used 16-bit instead of 8-bit machine words,
+had a hardware stack of only 16 levels and lacked some ALU primitives.
+The new backend was designed around these limitations.</p>
 <p><strong>Impact:</strong> Delivered under a Numonyx R&amp;D contract;
 the compiler supported devices deployed in high volume.</p>
 <p><strong>Non-volatile memory performance and Android boot
@@ -382,6 +382,6 @@ graded.</p>
 <em>Università degli Studi di Milano, Italy — 110/110 cum laude</em></p>
 <p>Thesis: <em>HyperReal: a paradigm for the design and synthesis of
 hard real-time control systems</em>.</p>
-<p class="stamp">Updated 25 December 2026 · git 5580501</p>
+<p class="stamp">Updated 25 December 2026 · git 4bce7a9</p>
 </body>
 </html>
