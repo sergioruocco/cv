@@ -171,9 +171,9 @@
   description: >-
     Ported GCC to a custom 16-bit microcontroller managing embedded NAND/NOR
     phase-change memories under hard real-time and security constraints. The
-    processor was not designed to run C (16-bit instead of 8-bit machine words, a
-    16-level hardware stack, missing ALU primitives); the new backend was designed
-    around these limitations.
+    processor was not designed to run C: memory was addressed in 16-bit units, with
+    no 8-bit bytes, the hardware stack had 16 levels and some ALU primitives were
+    missing. The new backend was designed around these limitations.
   impact: >-
     Delivered under a Numonyx R&D contract; the compiler supported devices
     deployed in high volume.
