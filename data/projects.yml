@@ -168,14 +168,14 @@
 - id: gcc-16bit
   period: "2009 – 2010"
   title: "GCC backend for a custom 16-bit microcontroller"
-  context: "Micron Italy (formerly STMicroelectronics) · Università di Milano-Bicocca"
+  context: "Numonyx (acquired by Micron in 2010) · Università di Milano-Bicocca"
   description: >-
     Ported the GNU GCC C compiler to a custom, non-standard 16-bit
     microcontroller managing embedded NAND/NOR phase-change memories under hard
     real-time constraints and security requirements. The target was poorly
     documented, requiring a new backend and extensive debugging with GDB.
   impact: >-
-    Delivered under a Micron R&D contract; the compiler supported devices
+    Delivered under a Numonyx R&D contract; the compiler supported devices
     deployed in high volume.
   featured: true
   tags: [industry, consulting, academic]
@@ -186,12 +186,12 @@
 - id: nvm-android-boot
   period: "2012 – 2014"
   title: "Non-volatile memory performance and Android boot time"
-  context: "Micron Italy · Università di Milano-Bicocca"
+  context: "Micron · Università di Milano-Bicocca"
   description: >-
     Investigated how the low-level specifications of Micron's non-volatile
     memories influence system performance, measured as Android boot time.
   impact: >-
-    Delivered under a second Micron R&D contract.
+    Delivered under an R&D contract signed directly with Micron.
   featured: true
   tags: [industry, academic]
 

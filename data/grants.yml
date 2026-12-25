@@ -18,11 +18,11 @@
     real-time embedded firmware design and development.
   url: "https://cordis.europa.eu/project/rcn/201942/factsheet/en"
 
-- name: "Micron R&D contracts"
+- name: "Numonyx and Micron R&D contracts"
   period: "2009 – 2014"
   amount: ""
   role: "Principal investigator and lead engineer"
-  partners: "Micron Italy (formerly STMicroelectronics)"
+  partners: "Numonyx (acquired by Micron in 2010), then Micron"
   description: >-
     Two consulting research contracts: a GCC port to a custom 16-bit
     microcontroller for phase-change memory (2009–2010), and an investigation
