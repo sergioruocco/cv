@@ -16,8 +16,8 @@ short: >-
   microkernel, the port of ARM MbedOS and its SDK to the ECS-DoT RISC-V SoC,
   Linux memory-management extensions for non-volatile DIMMs (which led to a CERN
   OpenLab collaboration), Linux and MbedOS drivers for video and deep-learning
-  accelerators, and the port of GCC to a custom 16-bit microcontroller for
-  NAND/NOR non-volatile memory under hard real-time constraints.
+  accelerators, and the port of GCC to a custom 16-bit NAND/NOR-memory
+  microcontroller that was not designed to run C.
 
 academic: >-
   Dr. Ruocco's research concerns the analysis, design and implementation of
@@ -87,8 +87,8 @@ hft: >-
   data can live in non-volatile DIMMs and be processed at memory speed, which
   led to a collaboration with CERN OpenLab, and applied it to the efficient
   persistence of financial transactions (ICCCRI 2015). He has written a GCC
-  backend from scratch for a custom microcontroller under hard real-time
-  constraints and led a cluster performance study for Seagate USA.
+  backend from scratch for a custom microcontroller not designed to run C,
+  and led a cluster performance study for Seagate USA.
 
 
   He is currently a Senior Software Engineer at EMASS, an NTU/A*STAR spin-off, where
