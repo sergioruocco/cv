@@ -16,7 +16,7 @@ groups:
 
   - name: "Languages and toolchains"
     items:
-      - "C, GCC/G++, GDB and the GNU toolchain, native and cross-compiled"
+      - "C and assembly; GCC/G++, GDB and the GNU toolchain, native and cross-compiled"
       - "GCC internals and backend development"
       - "Python, Bash, Git; Java (academic research, early 2000s); AI-assisted coding"
       - "Docker, GitLab CI multi-project pipelines, reproducible container-based SDK builds"

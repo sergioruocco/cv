@@ -16,7 +16,7 @@ groups:
 
   - name: "Languages and toolchains"
     items:
-      - "C, GCC/G++, GDB and the GNU toolchain, native and cross-compiled"
+      - "C and assembly; GCC/G++, GDB and the GNU toolchain, native and cross-compiled"
       - "GCC backend and cross-compiler development"
       - "Buildroot, Android SDK, MbedOS SDK"
       - "Python, Bash, Git, SSH, GPG, tmux/screen; AI-assisted coding"
@@ -35,5 +35,6 @@ groups:
       - "Real-time scheduling and temporal reflection"
       - default: "Performance analysis and system tracing"
         industry: "Performance analysis, tail-latency (\"jitter\") elimination and system tracing"
+      - industry: "Object-oriented analysis and design; software architecture"
       - "Debugging poorly documented hardware and software"
       - "Technical leadership, mentoring, procurement and project delivery"
