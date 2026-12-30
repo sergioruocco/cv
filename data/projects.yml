@@ -215,17 +215,12 @@
     Principal Investigator and technical lead for UNIMIB in two three-year EU
     ENIAC projects: SMART (techniques and tools for advanced real-time embedded
     firmware, €302,400) and TOISE (trusted computing for European embedded
-    systems, €556,000). Responsible for planning, budget, recruiting research
-    engineers and post-docs, and scientific and technical delivery.
+    systems, €556,000). Personally carried out most of the work, from planning
+    and budget to scientific and technical delivery.
   impact: >-
-    Funded a research fellowship and a team of post-docs and research engineers;
-    produced tools and techniques for advanced embedded firmware.
+    Produced tools and techniques for advanced embedded firmware.
   featured: true
   tags: [academic, industry, consulting]
-  overrides:
-    industry:
-      impact: >-
-        Funded a team of post-docs and research engineers.
 
 - id: imud
   period: "2007 – 2008"
