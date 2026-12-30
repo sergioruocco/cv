@@ -23,7 +23,7 @@ groups:
 
   - name: "Hardware"
     items:
-      - "ARM and RISC-V platforms; board bring-up, JTAG and RISC-V debug (OpenOCD)"
+      - "ARM and RISC-V platforms; board bring-up, JTAG and RISC-V debug (OpenOCD), logic analyser"
       - "Memory hierarchies and non-volatile memory (NV-DIMM, PCM, STT-MRAM); storage systems"
       - "FPGA boards, peripherals, memory maps and I/O devices"
 

@@ -24,7 +24,7 @@ groups:
 
   - name: "Architectures and hardware"
     items:
-      - "ARM and RISC-V platforms; board bring-up, JTAG and RISC-V debug (OpenOCD)"
+      - "ARM and RISC-V platforms; board bring-up, JTAG and RISC-V debug (OpenOCD), logic analyser"
       - "Microcontroller firmware on RP2040/RP2350: Pico SDK, PIO, TinyUSB, I²C and UART"
       - "FPGA boards, peripherals, memory maps and I/O devices"
       - "Non-volatile memory (NVM-DIMM, PCM, STT-MRAM) and storage systems"

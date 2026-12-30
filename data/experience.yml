@@ -23,13 +23,12 @@
   location: "Singapore"
   summary: >-
     Kept the ECS-DoT system-software engineering going between A*STAR I²R and
-    EMASS, laying the groundwork for the EMASS role: the first bare-metal SDK,
-    its SPI and camera drivers, and analysis of hardware bugs in the SoC's SPI
-    peripheral.
+    EMASS: the first bare-metal SDK and its SPI and camera drivers, used in the
+    hand-gesture recognition demo at Embedded World 2025.
   highlights:
     - "Developed the first bare-metal SDK for the ECS-DoT SoC."
-    - "Completed the bit-bang SPI driver and ported an SPI camera driver to the bare-metal SDK."
-    - "Isolated and analysed hardware bugs in the SoC's hardware SPI peripheral."
+    - "Completed the bit-bang SPI driver and integrated it with the Arducam camera drivers in the bare-metal SDK; used in the hand-gesture recognition demo shown at Embedded World 2025 (Nuremberg)."
+    - "Debugged the SoC's SPI interface with a logic analyser."
   tags: [academic, industry, consulting]
 
 - period: "06/2018 – 09/2023"

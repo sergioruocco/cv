@@ -49,9 +49,8 @@ industry: >-
   IT/DevOps infrastructure for the ECS-DoT ultra-low-power RISC-V AI SoC, used
   by the EMASS engineering team and its customers. This work began at NTU
   (2024–2025), where as a Research Fellow he kept the ECS-DoT system software
-  going between A*STAR I²R and EMASS, developing the first bare-metal SDK and
-  its SPI and camera drivers and isolating hardware bugs in the SoC's SPI
-  peripheral. He has a track
+  going between A*STAR I²R and EMASS, developing the first bare-metal SDK
+  and completing its SPI and camera drivers. He has a track
   record of turning difficult hardware into working systems: a GCC
   backend, Linux kernel and driver code, RTOS ports, board-support packages and
   performance-analysis tools. He is comfortable from board bring-up and JTAG to

@@ -37,7 +37,8 @@
     OpenOCD adapter and USB-serial bridge, and drives the boards' power control
     and measurement.
   impact: >-
-    Shipped to customers in tagged firmware releases since 07/2026.
+    Shipped to customers since 07/2026; JTAG, program upload and serial link
+    debugged and stress-tested.
   featured: true
   tags: [industry, consulting, academic]
 
