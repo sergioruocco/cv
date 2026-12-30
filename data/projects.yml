@@ -130,15 +130,15 @@
         microkernels, with microsecond-level accuracy, entirely at user level and
         without kernel changes.
     hft:
-      title: "User-level reflective real-time scheduling and jitter reduction on L4 microkernel"
+      title: "User-level reflective real-time scheduling and timing-error correction on L4 microkernel"
       description: >-
         Designed and implemented a reflective real-time scheduler entirely at
         user level on the L4-embedded microkernel, using only the standard L4
         API and a high-resolution timer, with no kernel changes; its critical
         path is the timer interrupt delivered by IPC with a direct process
         switch. A non-invasive, 13-line adaptive tactic in the scheduler's
-        strategy, based on closed-loop feedback calibration, reduced
-        interrupt-timing jitter by an order of magnitude.
+        strategy, based on closed-loop feedback calibration, cut the
+        timing error of time-critical actions by an order of magnitude.
         Also analysed how L4's synchronous IPC and its speed optimisations
         affect real-time scheduling and timeliness, and showed that the
         optimisations can be removed with minimal performance loss.

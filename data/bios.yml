@@ -80,7 +80,7 @@ hft: >-
   At NICTA he built on it a user-level,
   fine-grained adaptive real-time scheduler for the L4 microkernel (IEEE RTSS
   2006) that reached microsecond-level accuracy without kernel changes, where a
-  13-line closed-loop calibration tactic cut interrupt-timing jitter by an order
+  13-line closed-loop calibration tactic cut timing error by an order
   of magnitude, and analysed how the synchronous IPC of general-purpose L4
   microkernels, and its speed optimisations, affect real-time scheduling and
   timeliness. At A*STAR he extended Linux memory management so that persistent
