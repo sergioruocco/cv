@@ -217,15 +217,14 @@ bare-metal SDK releases since v4.0.0 (04/2026).</li>
 Engineering, Nanyang Technological University (NTU)</p>
 <p><em>04/2024 – 05/2025 · Singapore</em></p>
 <p>Kept the ECS-DoT system-software engineering going between A*STAR I²R
-and EMASS, laying the groundwork for the EMASS role: the first
-bare-metal SDK, its SPI and camera drivers, and analysis of hardware
-bugs in the SoC’s SPI peripheral.</p>
+and EMASS: the first bare-metal SDK and its SPI and camera drivers, used
+in the hand-gesture recognition demo at Embedded World 2025.</p>
 <ul>
 <li>Developed the first bare-metal SDK for the ECS-DoT SoC.</li>
-<li>Completed the bit-bang SPI driver and ported an SPI camera driver to
-the bare-metal SDK.</li>
-<li>Isolated and analysed hardware bugs in the SoC’s hardware SPI
-peripheral.</li>
+<li>Completed the bit-bang SPI driver and integrated it with the Arducam
+camera drivers in the bare-metal SDK; used in the hand-gesture
+recognition demo shown at Embedded World 2025 (Nuremberg).</li>
+<li>Debugged the SoC’s SPI interface with a logic analyser.</li>
 </ul>
 <p><strong>Senior Scientist II</strong> — A*STAR Institute for Infocomm
 Research (I²R)</p>
@@ -353,8 +352,8 @@ on the open-source DirtyJTAG firmware: it loads RISC-V applications into
 the SoC over JTAG at power-up, serves as an OpenOCD adapter and
 USB-serial bridge, and drives the boards’ power control and
 measurement.</p>
-<p><strong>Impact:</strong> Shipped to customers in tagged firmware
-releases since 07/2026.</p>
+<p><strong>Impact:</strong> Shipped to customers since 07/2026; JTAG,
+program upload and serial link debugged and stress-tested.</p>
 <p><strong>Power-management (DVFS) demonstrator for the ECS-DoT
 SoC</strong></p>
 <p><em>2026 · EMASS · ECS-DoT development boards</em></p>
@@ -602,15 +601,15 @@ Bash, Git, SSH, GPG, tmux/screen; AI-assisted coding; Docker and Buildx,
 GitLab CI multi-project pipelines, GitHub and GitLab container
 registries; IT/DevOps infrastructure for engineering teams.</p>
 <p><strong>Architectures and hardware.</strong> ARM and RISC-V
-platforms; board bring-up, JTAG and RISC-V debug (OpenOCD);
-Microcontroller firmware on RP2040/RP2350: Pico SDK, PIO, TinyUSB, I²C
-and UART; FPGA boards, peripherals, memory maps and I/O devices;
-Non-volatile memory (NVM-DIMM, PCM, STT-MRAM) and storage systems; AI
-accelerators and video-compression hardware.</p>
+platforms; board bring-up, JTAG and RISC-V debug (OpenOCD), logic
+analyser; Microcontroller firmware on RP2040/RP2350: Pico SDK, PIO,
+TinyUSB, I²C and UART; FPGA boards, peripherals, memory maps and I/O
+devices; Non-volatile memory (NVM-DIMM, PCM, STT-MRAM) and storage
+systems; AI accelerators and video-compression hardware.</p>
 <p><strong>Methods.</strong> Real-time scheduling and temporal
 reflection; Performance analysis and system tracing; Debugging poorly
 documented hardware and software; Technical leadership, mentoring,
 procurement and project delivery.</p>
-<p class="stamp">Updated 30 December 2026 · git 54597cb</p>
+<p class="stamp">Updated 31 December 2026 · git ffbf11d</p>
 </body>
 </html>
