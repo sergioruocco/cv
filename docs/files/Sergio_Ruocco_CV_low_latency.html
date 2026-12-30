@@ -145,8 +145,8 @@ outliers.</p>
 <p>At NICTA he built on it a user-level, fine-grained adaptive real-time
 scheduler for the L4 microkernel (IEEE RTSS 2006) that reached
 microsecond-level accuracy without kernel changes, where a 13-line
-closed-loop calibration tactic cut interrupt-timing jitter by an order
-of magnitude, and analysed how the synchronous IPC of general-purpose L4
+closed-loop calibration tactic cut timing error by an order of
+magnitude, and analysed how the synchronous IPC of general-purpose L4
 microkernels, and its speed optimisations, affect real-time scheduling
 and timeliness. At A*STAR he extended Linux memory management so that
 persistent data can live in non-volatile DIMMs and be processed at
@@ -168,19 +168,18 @@ of latency outliers can be traced.</p>
 <p><strong>Low-latency and real-time systems.</strong> Temporal
 reflection: timing as an explicit, observable and controllable object of
 the whole system (hardware, OS, runtime and application); closed-loop
-feedback calibration that reduced interrupt-timing jitter by an order of
-magnitude; Performance analysis, tail-latency (“jitter”) elimination and
-system tracing; Real-time scheduling and synchronous IPC in
-microkernels; persistent-memory data paths at memory speed
-(NV-DIMM).</p>
+feedback calibration that cut timing error by an order of magnitude;
+Performance analysis, tail-latency (“jitter”) elimination and system
+tracing; Real-time scheduling and synchronous IPC in microkernels;
+persistent-memory data paths at memory speed (NV-DIMM).</p>
 <p><strong>Operating systems.</strong> Linux kernel, memory management
 and device drivers; L4 microkernels, Zephyr, MbedOS, RTOS internals and
 porting; Linux (Debian, Ubuntu, Red Hat) on workstations and datacentre
 servers; ZFS, IPMI, RAID, GPU servers.</p>
-<p><strong>Languages and toolchains.</strong> C, GCC/G++, GDB and the
-GNU toolchain, native and cross-compiled; GCC internals and backend
-development; Python, Bash, Git; Java (academic research, early 2000s);
-AI-assisted coding; Docker, GitLab CI multi-project pipelines,
+<p><strong>Languages and toolchains.</strong> C and assembly; GCC/G++,
+GDB and the GNU toolchain, native and cross-compiled; GCC internals and
+backend development; Python, Bash, Git; Java (academic research, early
+2000s); AI-assisted coding; Docker, GitLab CI multi-project pipelines,
 reproducible container-based SDK builds.</p>
 <p><strong>Hardware.</strong> ARM and RISC-V platforms; board bring-up,
 JTAG and RISC-V debug (OpenOCD); Memory hierarchies and non-volatile
@@ -191,19 +190,19 @@ software architecture; Debugging poorly documented hardware and
 software; Technical leadership, mentoring, architecture decisions and
 end-to-end delivery with international colleagues.</p>
 <h2 id="selected-projects">Selected projects</h2>
-<p><strong>User-level reflective real-time scheduling and jitter
-reduction on L4 microkernel</strong></p>
+<p><strong>User-level reflective real-time scheduling and timing-error
+correction on L4 microkernel</strong></p>
 <p><em>2004 – 2007 · NICTA · ERTOS Programme</em></p>
 <p>Designed and implemented a reflective real-time scheduler entirely at
 user level on the L4-embedded microkernel, using only the standard L4
 API and a high-resolution timer, with no kernel changes; its critical
 path is the timer interrupt delivered by IPC with a direct process
 switch. A non-invasive, 13-line adaptive tactic in the scheduler’s
-strategy, based on closed-loop feedback calibration, reduced
-interrupt-timing jitter by an order of magnitude. Also analysed how L4’s
-synchronous IPC and its speed optimisations affect real-time scheduling
-and timeliness, and showed that the optimisations can be removed with
-minimal performance loss.</p>
+strategy, based on closed-loop feedback calibration, cut the timing
+error of time-critical actions by an order of magnitude. Also analysed
+how L4’s synchronous IPC and its speed optimisations affect real-time
+scheduling and timeliness, and showed that the optimisations can be
+removed with minimal performance loss.</p>
 <p><strong>Impact:</strong> Published at IEEE RTSS 2006 and OSPERT
 2006/2007 and in the EURASIP Journal on Embedded Systems; the work
 influenced the real-time features of the commercial OKL4
@@ -350,6 +349,6 @@ graded.</p>
 <em>Università degli Studi di Milano, Italy — 110/110 cum laude</em></p>
 <p>Thesis: <em>HyperReal: a paradigm for the design and synthesis of
 hard real-time control systems</em>.</p>
-<p class="stamp">Updated 25 December 2026 · git da01ac7</p>
+<p class="stamp">Updated 30 December 2026 · git 65dfa13</p>
 </body>
 </html>
