@@ -80,8 +80,9 @@
   summary: >-
     Real-time and operating-systems research on the L4 microkernel.
   highlights:
-    - "Analysed and improved the real-time properties of the general-purpose L4 microkernel."
-    - "Designed and implemented a reflective real-time scheduling framework (RTSS 2006; OSPERT 2006/2007; EURASIP JES 2008)."
+    - "Analysed the source of two L4 microkernels and documented how their IPC and interrupt paths schedule threads, including policies missing from the specification (OSPERT 2006; EURASIP JES 2008)."
+    - "Co-authored the study that measured the trade-off between IPC speed and predictable scheduling (OSPERT 2007)."
+    - "Designed and implemented a reflective real-time scheduler at user level, without kernel changes (RTSS 2006)."
     - "Visiting Fellow and conjoint lecturer at the University of New South Wales (2004–2007)."
   tags: [academic, industry, consulting]
 

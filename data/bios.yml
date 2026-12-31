@@ -26,7 +26,7 @@ academic: >-
   represent, observe and control its own temporal behaviour; he designed and
   implemented a reflective real-time scheduler for the L4 microkernel that
   achieves microsecond-level accuracy entirely at user level. At NICTA
-  he analysed and improved the real-time properties of general-purpose L4
+  he analysed the real-time properties of general-purpose L4
   microkernels. At A*STAR and NTU he worked on systems software and programming
   toolchains for non-volatile memory, storage systems, RISC-V
   platforms and AI accelerators, including the port of MbedOS and Linux device

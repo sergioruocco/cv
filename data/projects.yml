@@ -140,9 +140,9 @@
         switch. A non-invasive, 13-line adaptive tactic in the scheduler's
         strategy, based on closed-loop feedback calibration, cut the
         timing error of time-critical actions by an order of magnitude.
-        Also analysed how L4's synchronous IPC and its speed optimisations
-        affect real-time scheduling and timeliness, and showed that the
-        optimisations can be removed with minimal performance loss.
+        Also analysed from the kernel source how L4's IPC path bypasses the
+        scheduler, and co-authored the study that measured the cost of
+        respecting priorities instead: 2.5% of system throughput on average.
 
 - id: nvm-linux
   period: "2015"
