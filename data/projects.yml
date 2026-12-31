@@ -201,8 +201,8 @@
   title: "Active Discs Clusters Performance Study (ADCPS)"
   context: "A*STAR DSI, then I²R · funded by Seagate USA"
   description: >-
-    Industry-funded performance study of active disc clusters, covering
-    workload characterisation, measurement and analysis.
+    Led a study of the price versus performance of clusters of active discs, hard
+    disks with on-board CPUs that process data locally, using Hadoop benchmarks.
   impact: >-
     Delivered a performance study to Seagate USA.
   featured: true

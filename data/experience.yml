@@ -55,7 +55,7 @@
     solid-state storage and non-volatile memory.
   highlights:
     - "Extended Linux memory management to support non-volatile DIMMs; the work led to an invited collaboration with CERN OpenLab and a talk at CERN OpenLab 2015."
-    - "Led and delivered the Active Discs Clusters Performance Study (ADCPS) for Seagate USA (2017–2019), completed after the move to I²R."
+    - "Led the Active Discs Clusters Performance Study (ADCPS) for Seagate USA (2017–2019): price versus performance of hard disks with on-board CPUs running Hadoop benchmarks locally; completed after the move to I²R."
   tags: [academic, industry, consulting]
 
 - period: "04/2007 – 09/2012"
