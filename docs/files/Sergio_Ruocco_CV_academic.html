@@ -137,20 +137,20 @@ PhD introduced temporal reflection, a class of computational reflection
 through which a system can represent, observe and control its own
 temporal behaviour; he designed and implemented a reflective real-time
 scheduler for the L4 microkernel that achieves microsecond-level
-accuracy entirely at user level. At NICTA he analysed and improved the
-real-time properties of general-purpose L4 microkernels. At A*STAR and
-NTU he worked on systems software and programming toolchains for
-non-volatile memory, storage systems, RISC-V platforms and AI
-accelerators, including the port of MbedOS and Linux device drivers to
-the ECS-DoT SoC and its AI accelerator. He is currently a Senior
-Software Engineer at EMASS, building the full software stack (device
-drivers, RTOS, SDK and toolchains), the CI/CD build and test pipeline,
-and the IT/DevOps infrastructure for the ECS-DoT ultra-low-power AI SoC
-used by the EMASS engineering team and its customers; he planned its
-Zephyr RTOS port and delivered it with a newly formed team he mentored.
-His work has appeared at IEEE RTSS, ISCAS, TCAS-I and JETCAS and in the
-EURASIP Journal on Embedded Systems, and has led to several technology
-disclosures licensed to EMASS Pte Ltd.</p>
+accuracy entirely at user level. At NICTA he analysed the real-time
+properties of general-purpose L4 microkernels. At A*STAR and NTU he
+worked on systems software and programming toolchains for non-volatile
+memory, storage systems, RISC-V platforms and AI accelerators, including
+the port of MbedOS and Linux device drivers to the ECS-DoT SoC and its
+AI accelerator. He is currently a Senior Software Engineer at EMASS,
+building the full software stack (device drivers, RTOS, SDK and
+toolchains), the CI/CD build and test pipeline, and the IT/DevOps
+infrastructure for the ECS-DoT ultra-low-power AI SoC used by the EMASS
+engineering team and its customers; he planned its Zephyr RTOS port and
+delivered it with a newly formed team he mentored. His work has appeared
+at IEEE RTSS, ISCAS, TCAS-I and JETCAS and in the EURASIP Journal on
+Embedded Systems, and has led to several technology disclosures licensed
+to EMASS Pte Ltd.</p>
 <h2 id="research-interests">Research interests</h2>
 <ul>
 <li>Real-time and embedded systems</li>
@@ -286,10 +286,13 @@ Sydney</p>
 <p><em>04/2004 – 03/2007 · Australia</em></p>
 <p>Real-time and operating-systems research on the L4 microkernel.</p>
 <ul>
-<li>Analysed and improved the real-time properties of the
-general-purpose L4 microkernel.</li>
-<li>Designed and implemented a reflective real-time scheduling framework
-(RTSS 2006; OSPERT 2006/2007; EURASIP JES 2008).</li>
+<li>Analysed the source of two L4 microkernels and documented how their
+IPC and interrupt paths schedule threads, including policies missing
+from the specification (OSPERT 2006; EURASIP JES 2008).</li>
+<li>Co-authored the study that measured the trade-off between IPC speed
+and predictable scheduling (OSPERT 2007).</li>
+<li>Designed and implemented a reflective real-time scheduler at user
+level, without kernel changes (RTSS 2006).</li>
 <li>Visiting Fellow and conjoint lecturer at the University of New South
 Wales (2004–2007).</li>
 </ul>
@@ -483,7 +486,7 @@ citations</p></li>
 <li><p>K. Elphinstone, D. Greenaway, S. Ruocco, “Lazy Queueing and
 Direct Process Switch — Merit or Myths?,” <em>Workshop on Operating
 Systems Platforms for Embedded Real-Time Applications (OSPERT)</em>,
-Pisa, Italy. <a href="http://www.ertos.nicta.com.au/publications/papers/Elphinstone_GR_07.abstract">paper</a>
+Pisa, Italy. <a href="https://trustworthy.systems/publications/papers/Elphinstone_GR_07.abstract">paper</a>
 · 2 citations</p></li>
 <li><p>S. Ruocco, “User-Level Fine-Grained Adaptive Real-Time Scheduling
 via Temporal Reflection,” <em>27th IEEE Real-Time Systems Symposium
@@ -491,17 +494,17 @@ via Temporal Reflection,” <em>27th IEEE Real-Time Systems Symposium
 citations</p></li>
 <li><p>S. Ruocco, “Real-time Programming and L4 Microkernels,”
 <em>Workshop on Operating Systems Platforms for Embedded Real-Time
-Applications (OSPERT)</em>, Dresden, Germany. <a href="http://www.ertos.nicta.com.au/publications/papers/Ruocco_06.abstract">paper</a></p></li>
+Applications (OSPERT)</em>, Dresden, Germany. <a href="https://trustworthy.systems/publications/papers/Ruocco_06.abstract">paper</a></p></li>
 <li><p>K. Elphinstone, G. Heiser, R. Huuck, S. Petters, S. Ruocco,
 “L4cars,” <em>Embedded Security in Cars (ESCAR) Workshop</em>, Cologne,
-Germany. <a href="http://www.ertos.nicta.com.au/publications/papers/Elphinstone_HHPR_05.abstract.pml">paper</a></p></li>
+Germany. <a href="https://trustworthy.systems/publications/papers/Elphinstone_HHPR_05.abstract">paper</a></p></li>
 <li><p>D. C. Snowdon, S. Ruocco, G. Heiser, “Power Management and
 Dynamic Voltage Scaling: Myths and Facts,” <em>Workshop on Power Aware
-Real-time Computing (PARC)</em>, New Jersey, USA. <a href="http://www.ertos.nicta.com.au/publications/papers/Snowdon_RH_05.abstract">paper</a>
+Real-time Computing (PARC)</em>, New Jersey, USA. <a href="https://trustworthy.systems/publications/papers/Snowdon_RH_05.abstract">paper</a>
 · 115 citations</p></li>
 <li><p>F. Engel, G. Heiser, I. Kuz, S. M. Petters, S. Ruocco, “Operating
 Systems on SoCs: A Good Idea?,” <em>Workshop on Embedded Real-Time
-Systems Implementation (ERTSI)</em>, Lisbon, Portugal. <a href="http://www.ertos.nicta.com.au/publications/papers/Engel_HKPR_04.abstract">paper</a>
+Systems Implementation (ERTSI)</em>, Lisbon, Portugal. <a href="https://trustworthy.systems/publications/papers/Engel_HKPR_04.abstract">paper</a>
 · 13 citations</p></li>
 <li><p>D. Micucci, S. Ruocco, F. Tisato, A. Trentini, “Time Sensitive
 Architectures: A Reflective Approach,” <em>7th IEEE International
@@ -610,6 +613,6 @@ systems; AI accelerators and video-compression hardware.</p>
 reflection; Performance analysis and system tracing; Debugging poorly
 documented hardware and software; Technical leadership, mentoring,
 procurement and project delivery.</p>
-<p class="stamp">Updated 31 December 2026 · git ffbf11d</p>
+<p class="stamp">Updated 31 December 2026 · git ebe0076</p>
 </body>
 </html>

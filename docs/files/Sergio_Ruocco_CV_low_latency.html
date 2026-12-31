@@ -200,9 +200,9 @@ path is the timer interrupt delivered by IPC with a direct process
 switch. A non-invasive, 13-line adaptive tactic in the scheduler’s
 strategy, based on closed-loop feedback calibration, cut the timing
 error of time-critical actions by an order of magnitude. Also analysed
-how L4’s synchronous IPC and its speed optimisations affect real-time
-scheduling and timeliness, and showed that the optimisations can be
-removed with minimal performance loss.</p>
+from the kernel source how L4’s IPC path bypasses the scheduler, and
+co-authored the study that measured the cost of respecting priorities
+instead: 2.5% of system throughput on average.</p>
 <p><strong>Impact:</strong> Published at IEEE RTSS 2006 and OSPERT
 2006/2007 and in the EURASIP Journal on Embedded Systems; the work
 influenced the real-time features of the commercial OKL4
@@ -323,7 +323,7 @@ citations</p></li>
 <li><p>K. Elphinstone, D. Greenaway, S. Ruocco, “Lazy Queueing and
 Direct Process Switch — Merit or Myths?,” <em>Workshop on Operating
 Systems Platforms for Embedded Real-Time Applications (OSPERT)</em>,
-Pisa, Italy. <a href="http://www.ertos.nicta.com.au/publications/papers/Elphinstone_GR_07.abstract">paper</a></p></li>
+Pisa, Italy. <a href="https://trustworthy.systems/publications/papers/Elphinstone_GR_07.abstract">paper</a></p></li>
 <li><p>D. Micucci, S. Ruocco, F. Tisato, A. Trentini, “Time Sensitive
 Architectures: A Reflective Approach,” <em>7th IEEE International
 Symposium on Object-Oriented Real-Time Distributed Computing
@@ -348,6 +348,6 @@ graded.</p>
 <em>Università degli Studi di Milano, Italy — 110/110 cum laude</em></p>
 <p>Thesis: <em>HyperReal: a paradigm for the design and synthesis of
 hard real-time control systems</em>.</p>
-<p class="stamp">Updated 31 December 2026 · git ffbf11d</p>
+<p class="stamp">Updated 31 December 2026 · git ebe0076</p>
 </body>
 </html>
