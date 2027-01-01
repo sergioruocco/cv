@@ -728,6 +728,12 @@ def fix_docx_keep_together(path: Path, profile: dict, data: dict) -> None:
                 continue
             keep_next(paragraph)
 
+        # Pandoc writes the image's local path as its description: name the photo instead.
+        alt = f"Photo of {data['profile']['short_name']}"
+        for element in root.iter():
+            if element.tag.endswith(("}docPr", "}cNvPr")) and element.get("descr"):
+                element.set("descr", alt)
+
         document = ET.tostring(root, encoding="utf-8", xml_declaration=True)
 
         tmp = path.with_name(path.name + ".tmp")

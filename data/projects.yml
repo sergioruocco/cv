@@ -29,13 +29,13 @@
 
 - id: ecsdot-boot-agent
   period: "2026 – present"
-  title: "ECS-DoT boot agent and JTAG adapter on the Raspberry Pi Pico 2"
+  title: "ECS-DoT boot agent and JTAG adapter on the Raspberry Pi RP2350"
   context: "EMASS · ECS-DoT development boards"
   description: >-
     Directed the AI-assisted development of the boards' boot agent, based on the
     open-source DirtyJTAG firmware: it loads RISC-V applications into the SoC over JTAG at power-up, serves as an
-    OpenOCD adapter and USB-serial bridge, and drives the boards' power control
-    and measurement.
+    OpenOCD adapter and USB-serial bridge, and drives board power control and, on one board,
+    measurement.
   impact: >-
     Delivered to customers on development boards since 08/2026, including one
     now on public sale; JTAG, program upload and serial link stress-tested.

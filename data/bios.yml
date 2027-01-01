@@ -46,7 +46,7 @@ industry: >-
   of the ECS-DoT ultra-low-power RISC-V AI SoC, used by the EMASS engineering team
   and its customers, and planned its Zephyr RTOS port, delivered with a newly formed
   team he mentored. He now works on board firmware and product
-  demonstrators, and runs the team's Linux servers. His work on ECS-DoT began at A*STAR in
+  demonstrators, and runs Linux servers for EMASS. His work on ECS-DoT began at A*STAR in
   2019: he ported MbedOS and, at source level, the AI
   accelerator's Linux driver, from software
   emulators through FPGA prototypes to the fabricated chip; at NTU (2024–2025) he built its first bare-metal SDK. He has a track
