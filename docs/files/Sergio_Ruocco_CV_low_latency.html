@@ -131,7 +131,7 @@ EMASS (an NTU/A*STAR spin-off), Singapore</p>
 (secure)</a> · <a href="https://scholar.google.com/citations?user=q1574qIAAAAJ">Google
 Scholar</a> · <a href="https://www.linkedin.com/in/sergio-ruocco/">LinkedIn</a> · <a href="https://github.com/sergioruocco">GitHub</a> · <a href="https://sergioruocco.github.io/cv/">Website</a></p>
 <h2 id="profile">Profile</h2>
-<p>Systems engineer and computer scientist with 30 years of experience
+<p>Systems engineer and computer scientist with 31 years of experience
 in systems software engineering, from the hardware through real-time
 operating systems, microkernels, the Linux kernel and compiler
 toolchains up to software architecture, with a special interest in its
@@ -153,17 +153,19 @@ persistent data can live in non-volatile DIMMs and be processed at
 memory speed, which led to a collaboration with CERN OpenLab, and
 applied it to the efficient persistence of financial transactions
 (ICCCRI 2015). He has written a GCC backend from scratch for a custom
-microcontroller not designed to run C, and led a price-performance study
-of active disc clusters for Seagate USA.</p>
+microcontroller not designed to run C, and led a project for Seagate USA
+on active disc clusters, writing its benchmarking and analysis
+tools.</p>
 <p>He is currently a Senior Software Engineer at EMASS, an NTU/A*STAR
-spin-off, where he builds the full software stack of the ECS-DoT RISC-V
-AI SoC, to which he has ported two RTOSes, and the CI/CD pipeline that
-bakes its SDK into Docker images; he planned the Zephyr RTOS port and
-delivered it with a newly formed team he mentored. He approaches hard
-new ground as a scientist, understanding, modelling and measuring a
-system before changing it, and is familiar with computer architecture
-and with tools at the lowest level of the stack, where the root causes
-of latency outliers can be traced.</p>
+spin-off, where he built the SDK of the ECS-DoT RISC-V AI SoC, to which
+he had earlier ported MbedOS, and the CI/CD pipeline that publishes it
+as Docker images, and now works on the firmware of its development
+boards; he planned the Zephyr RTOS port and delivered it with a newly
+formed team he mentored. He approaches hard new ground as a scientist,
+understanding, modelling and measuring a system before changing it, and
+is familiar with computer architecture and with tools at the lowest
+level of the stack, where the root causes of latency outliers can be
+traced.</p>
 <h2 id="technical-skills">Technical skills</h2>
 <p><strong>Low-latency and real-time systems.</strong> Temporal
 reflection: timing as an explicit, observable and controllable object of
@@ -175,7 +177,7 @@ persistent-memory data paths at memory speed (NV-DIMM).</p>
 <p><strong>Operating systems.</strong> Linux kernel, memory management
 and device drivers; L4 microkernels, Zephyr, MbedOS, RTOS internals and
 porting; Linux (Debian, Ubuntu, Red Hat) on workstations and datacentre
-servers; ZFS, IPMI, RAID, GPU servers.</p>
+servers; KVM virtualisation, ZFS, RAID, IPMI.</p>
 <p><strong>Languages and toolchains.</strong> C and assembly; GCC/G++,
 GDB and the GNU toolchain, native and cross-compiled; GCC internals and
 backend development; Python, Bash, Git; Java (academic research, early
@@ -219,24 +221,27 @@ efficient persistence of financial transactions (ICCCRI 2015).</p>
 <p><strong>Active Discs Clusters Performance Study (ADCPS)</strong></p>
 <p><em>2017 – 2019 · A*STAR DSI, then I²R · funded by Seagate
 USA</em></p>
-<p>Led a study of the price versus performance of clusters of active
-discs, hard disks with on-board CPUs that process data locally, using
-Hadoop benchmarks.</p>
-<p><strong>Impact:</strong> Delivered a performance study to Seagate
-USA.</p>
+<p>Led the project and wrote its Bash and gnuplot tools: they run Hadoop
+benchmarks on clusters of hard disks with on-board CPUs, and compare any
+datasets in spider graphs.</p>
+<p><strong>Impact:</strong> Developed on a small test cluster in
+Singapore; delivered to Seagate USA for a large cluster on its site.</p>
 <p><strong>Full software stack, Zephyr RTOS and CI/CD pipeline for the
 ECS-DoT RISC-V SoC</strong></p>
-<p><em>2024 – present · NTU, then EMASS (an NTU/A*STAR spin-off) from
+<p><em>2024 – 2026 · NTU, then EMASS (an NTU/A*STAR spin-off) from
 06/2025</em></p>
-<p>Device drivers, bare-metal SDK and runtime, GCC RISC-V toolchains and
-the Zephyr RTOS port (planned, approved and delivered on time with a
-newly formed team he mentored) for ECS-DoT, a custom ultra-low-power SoC
-with a RISC-V core and dedicated AI accelerators; plus the CI/CD
-pipeline on self-hosted GitLab that builds, tests and bakes the SDKs
-into Docker images.</p>
+<p>Bare-metal SDK and runtime, GCC RISC-V toolchain and the Zephyr RTOS
+port (planned, approved and delivered on time with a newly formed team
+he mentored) for ECS-DoT, a custom ultra-low-power SoC with a RISC-V
+core and dedicated AI accelerators; plus the CI/CD pipeline on
+self-hosted GitLab that builds the SDKs and publishes them as Docker
+images.</p>
 <p><strong>Impact:</strong> Enables AI workloads on the ECS-DoT SoC.
-Zephyr is its second RTOS, after the MbedOS port and the AI-accelerator
-driver he delivered at A*STAR I²R.</p>
+Zephyr is its second RTOS, after MbedOS, which he ported at A*STAR I²R
+together with the AI-accelerator driver. He traced random multithreading
+crashes on ECS-DoT to MbedOS code written for another vendor’s CPU,
+which violates the RISC-V specification, and fixed them with one line of
+assembly.</p>
 <p><strong>GCC compiler backend for a custom non-volatile-memory
 microcontroller</strong></p>
 <p><em>2009 – 2010 · Numonyx (acquired by Micron in 2010) · Università
@@ -252,17 +257,18 @@ the compiler supported devices deployed in high volume.</p>
 <p><strong>Senior Software Engineer</strong> — EMASS (an NTU/A*STAR
 spin-off)</p>
 <p><em>06/2025 – present · Singapore</em></p>
-<p>End-to-end software for ECS-DoT, an ultra-low-power AI SoC with a
-RISC-V core and dedicated hardware accelerators. Research and
-development of the full stack of software and tools — device drivers,
-RTOS, SDK and toolchains — to compile, optimise and run AI applications
-on a custom SoC designed and fabricated by the team.</p>
+<p>System software for ECS-DoT, an ultra-low-power AI SoC with a RISC-V
+core and dedicated hardware accelerators, designed and fabricated by the
+team. Built its SDK, toolchain and release pipeline and led its Zephyr
+RTOS port; now works on board firmware (RP2350, nRF5340) and product
+demonstrators.</p>
 <p><strong>Research Fellow</strong> — School of Computer Science and
 Engineering, Nanyang Technological University (NTU)</p>
 <p><em>04/2024 – 05/2025 · Singapore</em></p>
 <p>Kept the ECS-DoT system-software engineering going between A*STAR I²R
-and EMASS: the first bare-metal SDK and its SPI and camera drivers, used
-in the hand-gesture recognition demo at Embedded World 2025.</p>
+and EMASS: the first bare-metal SDK and its SPI driver, integrated with
+the camera drivers and used in the hand-gesture recognition demo at
+Embedded World 2025.</p>
 <p><strong>Senior Scientist II</strong> — A*STAR Institute for Infocomm
 Research (I²R)</p>
 <p><em>06/2018 – 09/2023 · Singapore</em></p>
@@ -349,6 +355,6 @@ graded.</p>
 <em>Università degli Studi di Milano, Italy — 110/110 cum laude</em></p>
 <p>Thesis: <em>HyperReal: a paradigm for the design and synthesis of
 hard real-time control systems</em>.</p>
-<p class="stamp">Updated 31 December 2026 · git a50842f</p>
+<p class="stamp">Updated 1 January 2027 · git 31e16e9</p>
 </body>
 </html>

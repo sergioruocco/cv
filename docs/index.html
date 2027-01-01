@@ -43,7 +43,7 @@
   <main class="wrap">
     <section id="about">
       <h2>About</h2>
-      <p class="lead">Dr. Ruocco's research concerns the analysis, design and implementation of time-sensitive and time-aware computer systems. His PhD introduced temporal reflection, a class of computational reflection through which a system can represent, observe and control its own temporal behaviour; he designed and implemented a reflective real-time scheduler for the L4 microkernel that achieves microsecond-level accuracy entirely at user level. At NICTA he analysed the real-time properties of general-purpose L4 microkernels. At A*STAR and NTU he worked on systems software and programming toolchains for non-volatile memory, storage systems, RISC-V platforms and AI accelerators, including the port of MbedOS and Linux device drivers to the ECS-DoT SoC and its AI accelerator. He is currently a Senior Software Engineer at EMASS, building the full software stack (device drivers, RTOS, SDK and toolchains), the CI/CD build and test pipeline, and the IT/DevOps infrastructure for the ECS-DoT ultra-low-power AI SoC used by the EMASS engineering team and its customers; he planned its Zephyr RTOS port and delivered it with a newly formed team he mentored. His work has appeared at IEEE RTSS, ISCAS, TCAS-I and JETCAS and in the EURASIP Journal on Embedded Systems, and has led to several technology disclosures licensed to EMASS Pte Ltd.</p>
+      <p class="lead">Dr. Ruocco's research concerns the analysis, design and implementation of time-sensitive and time-aware computer systems. His PhD introduced temporal reflection, a class of computational reflection through which a system can represent, observe and control its own temporal behaviour; he designed and implemented a reflective real-time scheduler for the L4 microkernel that achieves microsecond-level accuracy entirely at user level. At NICTA he analysed the real-time properties of general-purpose L4 microkernels. At A*STAR and NTU he worked on systems software and programming toolchains for non-volatile memory, storage systems, RISC-V platforms and AI accelerators, including the port of MbedOS and Linux device drivers to the ECS-DoT SoC and its AI accelerator. He is currently a Senior Software Engineer at EMASS, where he built the SDK, toolchains and build and release pipeline of the ECS-DoT ultra-low-power AI SoC, used by the EMASS engineering team and its customers, and now works on board firmware and product demonstrators; he planned its Zephyr RTOS port and delivered it with a newly formed team he mentored. His work has appeared at IEEE RTSS, ISCAS, TCAS-I and JETCAS and in the EURASIP Journal on Embedded Systems, and has led to several technology disclosures licensed to EMASS Pte Ltd.</p>
     </section>
 
     <section id="interests">
@@ -128,10 +128,10 @@
           <div class="timeline-body">
             <h3>Senior Software Engineer</h3>
             <p class="org">EMASS (an NTU/A*STAR spin-off)</p>
-<p>End-to-end software for ECS-DoT, an ultra-low-power AI SoC with a RISC-V core and dedicated hardware accelerators. Research and development of the full stack of software and tools — device drivers, RTOS, SDK and toolchains — to compile, optimise and run AI applications on a custom SoC designed and fabricated by the team.</p>            <ul>
-              <li>Planned the port of the Zephyr RTOS to ECS-DoT and, once approved, delivered it on time by training and mentoring a newly formed small team; packages the Zephyr SDK (board support, containers, debug tooling).</li>
-              <li>Develops and releases the bare-metal SDK and runtime of the ECS-DoT ultra-low-power AI SoC; integrates and qualifies the GCC RISC-V cross-toolchains (GCC 7 and GCC 11, x86-64 and arm64 hosts).</li>
-              <li>Targets a RISC-V core with dedicated deep-learning accelerators for edge AI IoT applications.</li>
+<p>System software for ECS-DoT, an ultra-low-power AI SoC with a RISC-V core and dedicated hardware accelerators, designed and fabricated by the team. Built its SDK, toolchain and release pipeline and led its Zephyr RTOS port; now works on board firmware (RP2350, nRF5340) and product demonstrators.</p>            <ul>
+              <li>Planned the port of the Zephyr RTOS to ECS-DoT and, once approved, delivered it on time by training and mentoring a newly formed small team; packaged the Zephyr SDK (board support, containers, debug tooling).</li>
+              <li>Developed, released and maintained the bare-metal SDK and runtime of the ECS-DoT ultra-low-power AI SoC; integrated its GCC 7 RISC-V cross-toolchain (x86-64 and arm64 hosts) and evaluated the move to GCC 11.</li>
+              <li>Runs the virtualised Linux servers behind the build pipeline, GPU computing and licensed chip-design tools.</li>
             </ul>
           </div>
         </div>
@@ -140,8 +140,8 @@
           <div class="timeline-body">
             <h3>Research Fellow</h3>
             <p class="org">School of Computer Science and Engineering, Nanyang Technological University (NTU)</p>
-<p>Kept the ECS-DoT system-software engineering going between A*STAR I²R and EMASS: the first bare-metal SDK and its SPI and camera drivers, used in the hand-gesture recognition demo at Embedded World 2025.</p>            <ul>
-              <li>Developed the first bare-metal SDK for the ECS-DoT SoC.</li>
+<p>Kept the ECS-DoT system-software engineering going between A*STAR I²R and EMASS: the first bare-metal SDK and its SPI driver, integrated with the camera drivers and used in the hand-gesture recognition demo at Embedded World 2025.</p>            <ul>
+              <li>Built the first bare-metal SDK for the ECS-DoT SoC, adapted from an open-source RISC-V SDK.</li>
               <li>Completed the bit-bang SPI driver and integrated it with the Arducam camera drivers in the bare-metal SDK; used in the hand-gesture recognition demo shown at Embedded World 2025 (Nuremberg).</li>
               <li>Debugged the SoC's SPI interface with a logic analyser.</li>
             </ul>
@@ -153,9 +153,9 @@
             <h3>Senior Scientist II</h3>
             <p class="org">A*STAR Institute for Infocomm Research (I²R)</p>
 <p>Embedded real-time operating systems, SDKs, firmware and drivers for a RISC-V-based SoC customised with a deep-learning accelerator for ultra-low-power edge-IoT applications.</p>            <ul>
-              <li>Delivered the port of ARM MbedOS 5.12.4 and its SDK to the ECS-DoT RISC-V SoC, including CPU core, peripherals, memory map and I/O devices.</li>
-              <li>Ported the AI accelerator's ARM Linux kernel driver to MbedOS on the ECS-DoT RISC-V CPU, and traced the Linux compiler and kernel driver for the accelerator.</li>
-              <li>Containerised the ECS-DoT SDK build with Docker, including OpenOCD and JTAG/USB board access (2023): the starting point of the SDK build-and-release pipeline later run at EMASS.</li>
+              <li>Ported ARM MbedOS 5.12.4 and, at source level, the AI accelerator's Linux driver to the new ECS-DoT RISC-V SoC (2019–2023), from software emulators through FPGA prototypes to the fabricated chip, reconciling diverging MbedOS source trees and three SoCs with different CPU behaviour, peripherals and memory maps. MbedOS ran on the FPGA by January 2022, before the chip was fabricated.</li>
+              <li>Traced random multithreading crashes on ECS-DoT to MbedOS code written for another vendor's CPU, which violates the RISC-V specification; fixed them with one line of assembly.</li>
+              <li>Instrumented the AI accelerator's Linux kernel driver to trace every register access (2020), and its compiler (2023); colleagues used the traces to build bare-metal code that ran on the accelerator and to find bugs in early hardware prototypes.</li>
             </ul>
           </div>
         </div>
@@ -166,7 +166,7 @@
             <p class="org">A*STAR Data Storage Institute (DSI)</p>
 <p>Systems software and programming-toolchain research for next-generation solid-state storage and non-volatile memory.</p>            <ul>
               <li>Extended Linux memory management to support non-volatile DIMMs; the work led to an invited collaboration with CERN OpenLab and a talk at CERN OpenLab 2015.</li>
-              <li>Led the Active Discs Clusters Performance Study (ADCPS) for Seagate USA (2017–2019): price versus performance of hard disks with on-board CPUs running Hadoop benchmarks locally; completed after the move to I²R.</li>
+              <li>Led the Active Discs Clusters Performance Study (ADCPS) for Seagate USA (2017–2019): price versus performance of hard disks with on-board CPUs. Wrote the Bash and gnuplot tools that run the Hadoop benchmarks and compare any datasets in spider graphs, on a small test cluster in Singapore, and delivered them for a large cluster at Seagate. Completed after the move to I²R.</li>
             </ul>
           </div>
         </div>
@@ -206,7 +206,7 @@
 
   <footer>
     <div class="wrap">
-      <span>© 2026 Sergio Ruocco. Last updated 2026-12-31 (git a50842f).</span>
+      <span>© 2027 Sergio Ruocco. Last updated 2027-01-01 (git 31e16e9).</span>
       <span>Citation counts: OpenAlex. Live counts: <a href="https://scholar.google.com/citations?user=q1574qIAAAAJ">Google Scholar</a>.</span>
     </div>
   </footer>

@@ -131,17 +131,18 @@ EMASS (an NTU/A*STAR spin-off), Singapore</p>
 (secure)</a> · <a href="https://scholar.google.com/citations?user=q1574qIAAAAJ">Google
 Scholar</a> · <a href="https://www.linkedin.com/in/sergio-ruocco/">LinkedIn</a> · <a href="https://github.com/sergioruocco">GitHub</a> · <a href="https://sergioruocco.github.io/cv/">Website</a></p>
 <h2 id="profile">Profile</h2>
-<p>Hands-on systems R&amp;D leader with 30 years of experience spanning
+<p>Hands-on systems R&amp;D leader with 31 years of experience spanning
 operating systems, compilers and embedded platforms. Dr. Ruocco is
-currently a Senior Software Engineer at EMASS, where he builds the
-bare-metal SDK and runtime, the Zephyr RTOS port (which he planned and
-delivered with a newly formed team he mentored), the CI/CD build and
-test pipeline, and the IT/DevOps infrastructure for the ECS-DoT
-ultra-low-power RISC-V AI SoC, used by the EMASS engineering team and
-its customers. This work began at NTU (2024–2025), where as a Research
-Fellow he kept the ECS-DoT system software going between A*STAR I²R and
-EMASS, developing the first bare-metal SDK and completing its SPI and
-camera drivers. He has a track record of turning difficult hardware into
+currently a Senior Software Engineer at EMASS, where he built the
+bare-metal SDK and runtime and the build and release pipeline of the
+ECS-DoT ultra-low-power RISC-V AI SoC, used by the EMASS engineering
+team and its customers, and planned its Zephyr RTOS port, delivered with
+a newly formed team he mentored. He now works on board firmware and
+product demonstrators, and runs the team’s Linux servers. His work on
+ECS-DoT began at A*STAR in 2019: he ported MbedOS and, at source level,
+the AI accelerator’s Linux driver, from software emulators through FPGA
+prototypes to the fabricated chip; at NTU (2024–2025) he built its first
+bare-metal SDK. He has a track record of turning difficult hardware into
 working systems: a GCC backend, Linux kernel and driver code, RTOS
 ports, board-support packages and performance-analysis tools. He is
 comfortable from board bring-up and JTAG to kernel memory management and
@@ -156,9 +157,10 @@ outliers (“jitter”) across OS, memory and hardware layers.</p>
 <p><strong>Operating systems and platforms.</strong> Linux (Debian,
 Ubuntu, Mint, Red Hat) on workstations and datacentre servers; L4
 microkernels, MbedOS, Zephyr, RTOS internals and porting; Linux kernel,
-memory management and device drivers; ZFS and zfs-root workstations and
-storage servers; IPMI, RAID, GPU servers; Secure build systems and
-export-controlled software licence servers.</p>
+memory management and device drivers; Proxmox/KVM virtualisation, GPU
+passthrough, ZFS (including root on ZFS), RAID, replication and backup,
+IPMI; Access-restricted build infrastructure; licence servers for
+export-controlled chip-design software, with yearly audits.</p>
 <p><strong>Languages and toolchains.</strong> C and assembly; GCC/G++,
 GDB and the GNU toolchain, native and cross-compiled; GCC backend and
 cross-compiler development; Buildroot, Android SDK, MbedOS SDK; Python,
@@ -180,17 +182,18 @@ Technical leadership, mentoring, procurement and project delivery.</p>
 <p><strong>Senior Software Engineer</strong> — EMASS (an NTU/A*STAR
 spin-off)</p>
 <p><em>06/2025 – present · Singapore</em></p>
-<p>End-to-end software for ECS-DoT, an ultra-low-power AI SoC with a
-RISC-V core and dedicated hardware accelerators. Research and
-development of the full stack of software and tools — device drivers,
-RTOS, SDK and toolchains — to compile, optimise and run AI applications
-on a custom SoC designed and fabricated by the team.</p>
+<p>System software for ECS-DoT, an ultra-low-power AI SoC with a RISC-V
+core and dedicated hardware accelerators, designed and fabricated by the
+team. Built its SDK, toolchain and release pipeline and led its Zephyr
+RTOS port; now works on board firmware (RP2350, nRF5340) and product
+demonstrators.</p>
 <p><strong>Research Fellow</strong> — School of Computer Science and
 Engineering, Nanyang Technological University (NTU)</p>
 <p><em>04/2024 – 05/2025 · Singapore</em></p>
 <p>Kept the ECS-DoT system-software engineering going between A*STAR I²R
-and EMASS: the first bare-metal SDK and its SPI and camera drivers, used
-in the hand-gesture recognition demo at Embedded World 2025.</p>
+and EMASS: the first bare-metal SDK and its SPI driver, integrated with
+the camera drivers and used in the hand-gesture recognition demo at
+Embedded World 2025.</p>
 <p><strong>Senior Scientist II</strong> — A*STAR Institute for Infocomm
 Research (I²R)</p>
 <p><em>06/2018 – 09/2023 · Singapore</em></p>
@@ -224,15 +227,14 @@ support — at a time when other digital webcams were serial or USB.</p>
 <h2 id="selected-projects">Selected projects</h2>
 <p><strong>Full software stack for the ECS-DoT ultra-low-power RISC-V AI
 SoC</strong></p>
-<p><em>2024 – present · NTU, then EMASS (an NTU/A*STAR spin-off) from
+<p><em>2024 – 2026 · NTU, then EMASS (an NTU/A*STAR spin-off) from
 06/2025</em></p>
-<p>Research and develop the device drivers, RTOS, SDK and toolchains
-needed to compile, optimise and run AI applications on ECS-DoT, a custom
-ultra-low-power SoC with a RISC-V core and dedicated hardware
-accelerators, designed and fabricated by the team.</p>
+<p>Developed the SDK, runtime, toolchains, RTOS port and release
+pipeline needed to compile, optimise and run AI applications on ECS-DoT,
+a custom ultra-low-power SoC with a RISC-V core and dedicated hardware
+accelerators.</p>
 <p><strong>Impact:</strong> Enables AI workloads on the ECS-DoT SoC;
-builds on the AI-accelerator driver and RTOS work done at A*STAR
-I²R.</p>
+used by the team and its customers.</p>
 <p><strong>ECS-DoT boot agent and JTAG adapter on the Raspberry Pi Pico
 2</strong></p>
 <p><em>2026 – present · EMASS · ECS-DoT development boards</em></p>
@@ -241,32 +243,35 @@ on the open-source DirtyJTAG firmware: it loads RISC-V applications into
 the SoC over JTAG at power-up, serves as an OpenOCD adapter and
 USB-serial bridge, and drives the boards’ power control and
 measurement.</p>
-<p><strong>Impact:</strong> Shipped to customers since 07/2026; JTAG,
-program upload and serial link debugged and stress-tested.</p>
+<p><strong>Impact:</strong> Delivered to customers on development boards
+since 08/2026, including one now on public sale; JTAG, program upload
+and serial link stress-tested.</p>
 <p><strong>Power-management (DVFS) demonstrator for the ECS-DoT
 SoC</strong></p>
 <p><em>2026 · EMASS · ECS-DoT development boards</em></p>
-<p>Led the SoC’s power-management work: set the goal and scope, designed
-the protocol between the SoC and its board controller, and diagnosed the
-key timing error in the clock-change sequence.</p>
-<p><strong>Impact:</strong> On silicon, core power fell by 71% in
-low-power mode and 80% with the clock stopped.</p>
+<p>Led the SoC’s power-management work: set the goal and scope, directed
+the design of the protocol between the SoC and its board controller, and
+diagnosed the key timing error in the clock-change sequence.</p>
+<p><strong>Impact:</strong> Software on the SoC can lower its clock and
+voltage or stop its clock; core power fell by up to 80% on silicon.</p>
 <p><strong>MbedOS and SDK port to the ECS-DoT RISC-V SoC</strong></p>
-<p><em>2020 – 2024 · A*STAR I²R / NTU · ECS-DoT Edge SoC with AI
+<p><em>2019 – 2023 · A*STAR I²R · ECS-DoT Edge SoC with AI
 acceleration</em></p>
 <p>Ported the ARM MbedOS 5.12.4 RTOS and its SDK to the ECS-DoT SoC,
-covering a different CPU core, instruction set, peripherals, memory map
-and I/O devices. Both the RTOS source code and the SoC were sparsely
-documented, so the port required extensive debugging with GDB.</p>
-<p><strong>Impact:</strong> Delivered a working RTOS port and
-board-support package; technology disclosure SWIP-PMEP-2022-31, licensed
-to EMASS Pte Ltd.</p>
+from simulator to FPGA prototypes to the fabricated chip, across three
+SoCs with different CPU behaviour, peripherals and memory maps, and
+diverging MbedOS source trees. Traced random multithreading crashes to
+MbedOS code written for another vendor’s CPU, which violates the RISC-V
+specification; fixed them with one line of assembly.</p>
+<p><strong>Impact:</strong> Single-handedly delivered a proof-of-concept
+RTOS port that booted on real hardware with a working serial driver;
+technology disclosure SWIP-PMEP-2022-31, licensed to EMASS Pte Ltd.</p>
 <p><strong>AI accelerator Linux kernel driver port to MbedOS on
 RISC-V</strong></p>
-<p><em>2022 – 2023 · A*STAR I²R · ECS-DoT</em></p>
-<p>Ported the AI accelerator’s ARM Linux kernel driver to MbedOS on the
-ECS-DoT RISC-V CPU, adapting the driver to a new operating system,
-memory map and device model.</p>
+<p><em>2019 – 2023 · A*STAR I²R · ECS-DoT</em></p>
+<p>Ported the AI accelerator’s ARM Linux kernel driver, at source level,
+to MbedOS on RISC-V, starting on an emulator before the chip existed and
+adapting it to a new operating system, memory map and device model.</p>
 <p><strong>Impact:</strong> Technology disclosure SWIP-PNVD-2022-33,
 licensed to EMASS Pte Ltd.</p>
 <p><strong>Real-time extensions and reflective scheduling for the L4
@@ -299,20 +304,21 @@ hardware stack and missing ALU primitives.</p>
 the compiler supported devices deployed in high volume.</p>
 <p><strong>Non-volatile memory performance and Android boot
 time</strong></p>
-<p><em>2012 – 2014 · Micron · Università di Milano-Bicocca</em></p>
+<p><em>2011 – 2012 · Micron · Università di Milano-Bicocca</em></p>
 <p>Investigated how the low-level specifications of Micron’s
 non-volatile memories influence system performance, measured as Android
-boot time.</p>
-<p><strong>Impact:</strong> Delivered under an R&amp;D contract signed
-directly with Micron.</p>
+boot time. Instrumented the Android I/O paths, built custom emulator
+images and ran the Linux build server.</p>
+<p><strong>Impact:</strong> R&amp;D contract signed directly with
+Micron; led the work up to its mid-project review in September 2012.</p>
 <p><strong>Active Discs Clusters Performance Study (ADCPS)</strong></p>
 <p><em>2017 – 2019 · A*STAR DSI, then I²R · funded by Seagate
 USA</em></p>
-<p>Led a study of the price versus performance of clusters of active
-discs, hard disks with on-board CPUs that process data locally, using
-Hadoop benchmarks.</p>
-<p><strong>Impact:</strong> Delivered a performance study to Seagate
-USA.</p>
+<p>Led the project and wrote its Bash and gnuplot tools: they run Hadoop
+benchmarks on clusters of hard disks with on-board CPUs, and compare any
+datasets in spider graphs.</p>
+<p><strong>Impact:</strong> Developed on a small test cluster in
+Singapore; delivered to Seagate USA for a large cluster on its site.</p>
 <p><strong>EU ENIAC SMART and TOISE projects</strong></p>
 <p><em>2009 – 2013 · Università di Milano-Bicocca · Micron Italy and
 STMicroelectronics</em></p>
@@ -380,6 +386,6 @@ graded.</p>
 <em>Università degli Studi di Milano, Italy — 110/110 cum laude</em></p>
 <p>Thesis: <em>HyperReal: a paradigm for the design and synthesis of
 hard real-time control systems</em>.</p>
-<p class="stamp">Updated 31 December 2026 · git a50842f</p>
+<p class="stamp">Updated 1 January 2027 · git 31e16e9</p>
 </body>
 </html>
