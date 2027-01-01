@@ -3,11 +3,11 @@
 
 short: >-
   Dr. Sergio Ruocco is a Senior Software Engineer at EMASS, an NTU/A*STAR
-  spin-off in Singapore, where he builds the full software stack (device drivers, RTOS,
-  SDK and toolchains), the CI/CD
-  build and test pipeline, and the IT/DevOps infrastructure for ECS-DoT, an
-  ultra-low-power AI SoC with a RISC-V core and dedicated hardware
-  accelerators, used by the EMASS engineering team and its customers. He planned the Zephyr
+  spin-off in Singapore, where he built the SDK, toolchains and build and release pipeline for ECS-DoT,
+  an ultra-low-power AI SoC with a RISC-V core and dedicated hardware
+  accelerators, and now works on the firmware of its development boards and on
+  product demonstrators. The SDK is used by the EMASS engineering team and its
+  customers. He planned the Zephyr
   RTOS port and delivered it with a newly formed team he mentored. He has {years} years of academic and industrial R&D in embedded and
   real-time systems, operating-system kernels and compilers. He holds a Master's
   degree cum laude and a PhD in Computer Science from the Università degli Studi
@@ -31,11 +31,10 @@ academic: >-
   toolchains for non-volatile memory, storage systems, RISC-V
   platforms and AI accelerators, including the port of MbedOS and Linux device
   drivers to the ECS-DoT SoC and its AI accelerator. He is currently a
-  Senior Software Engineer at EMASS, building the full software stack (device drivers, RTOS,
-  SDK and toolchains), the
-  CI/CD build and test pipeline, and the IT/DevOps infrastructure for the
-  ECS-DoT ultra-low-power AI SoC used by the EMASS engineering team and its
-  customers; he planned its Zephyr RTOS port and delivered it with a newly formed
+  Senior Software Engineer at EMASS, where he built the SDK, toolchains and build
+  and release pipeline of the ECS-DoT ultra-low-power AI SoC, used by the EMASS
+  engineering team and its customers, and now works on board firmware and product
+  demonstrators; he planned its Zephyr RTOS port and delivered it with a newly formed
   team he mentored. His work has appeared at IEEE RTSS, ISCAS,
   TCAS-I and JETCAS and in the EURASIP Journal on Embedded Systems, and has led
   to several technology disclosures licensed to EMASS Pte Ltd.
@@ -43,14 +42,14 @@ academic: >-
 industry: >-
   Hands-on systems R&D leader with {years} years of experience spanning operating
   systems, compilers and embedded platforms. Dr. Ruocco is currently a Senior
-  Software Engineer at EMASS, where he builds the bare-metal SDK and runtime, the
-  Zephyr RTOS port (which he planned and delivered with a newly formed team he
-  mentored), the CI/CD build and test pipeline, and the
-  IT/DevOps infrastructure for the ECS-DoT ultra-low-power RISC-V AI SoC, used
-  by the EMASS engineering team and its customers. This work began at NTU
-  (2024–2025), where as a Research Fellow he kept the ECS-DoT system software
-  going between A*STAR I²R and EMASS, developing the first bare-metal SDK
-  and completing its SPI and camera drivers. He has a track
+  Software Engineer at EMASS, where he built the bare-metal SDK and runtime and the build and release pipeline
+  of the ECS-DoT ultra-low-power RISC-V AI SoC, used by the EMASS engineering team
+  and its customers, and planned its Zephyr RTOS port, delivered with a newly formed
+  team he mentored. He now works on board firmware and product
+  demonstrators, and runs the team's Linux servers. His work on ECS-DoT began at A*STAR in
+  2019: he ported MbedOS and, at source level, the AI
+  accelerator's Linux driver, from software
+  emulators through FPGA prototypes to the fabricated chip; at NTU (2024–2025) he built its first bare-metal SDK. He has a track
   record of turning difficult hardware into working systems: a GCC
   backend, Linux kernel and driver code, RTOS ports, board-support packages and
   performance-analysis tools. He is comfortable from board bring-up and JTAG to
@@ -87,13 +86,14 @@ hft: >-
   led to a collaboration with CERN OpenLab, and applied it to the efficient
   persistence of financial transactions (ICCCRI 2015). He has written a GCC
   backend from scratch for a custom microcontroller not designed to run C,
-  and led a price-performance study of active disc clusters for Seagate USA.
+  and led a project for Seagate USA on active disc clusters, writing its
+  benchmarking and analysis tools.
 
 
   He is currently a Senior Software Engineer at EMASS, an NTU/A*STAR spin-off, where
-  he builds the full software stack of the ECS-DoT RISC-V AI SoC, to which he
-  has ported two RTOSes, and the CI/CD pipeline that bakes its SDK into Docker
-  images; he planned the Zephyr RTOS port and delivered it with a newly formed
+  he built the SDK of the ECS-DoT RISC-V AI SoC, to which he had earlier ported
+  MbedOS, and the CI/CD pipeline that publishes it as Docker images, and now works
+  on the firmware of its development boards; he planned the Zephyr RTOS port and delivered it with a newly formed
   team he mentored. He approaches hard new ground as a scientist,
   understanding, modelling and measuring a system before changing it, and is
   familiar with computer architecture and with tools at the lowest level of the

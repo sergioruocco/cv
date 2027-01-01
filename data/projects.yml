@@ -1,31 +1,31 @@
 - id: emass-ai-soc
-  period: "2024 – present"
+  period: "2024 – 2026"
   title: "Full software stack for the ECS-DoT ultra-low-power RISC-V AI SoC"
   context: "NTU, then EMASS (an NTU/A*STAR spin-off) from 06/2025"
   description: >-
-    Research and develop the device drivers, RTOS, SDK and toolchains needed to
-    compile, optimise and run AI applications on ECS-DoT, a custom ultra-low-power
-    SoC with a RISC-V core and dedicated hardware accelerators, designed and
-    fabricated by the team.
+    Developed the SDK, runtime, toolchains, RTOS port and release pipeline needed
+    to compile, optimise and run AI applications on ECS-DoT, a custom ultra-low-power
+    SoC with a RISC-V core and dedicated hardware accelerators.
   impact: >-
-    Enables AI workloads on the ECS-DoT SoC; builds on the AI-accelerator driver
-    and RTOS work done at A*STAR I²R.
+    Enables AI workloads on the ECS-DoT SoC; used by the team and its customers.
   featured: true
   tags: [academic, industry, consulting]
   overrides:
     hft:
       title: "Full software stack, Zephyr RTOS and CI/CD pipeline for the ECS-DoT RISC-V SoC"
       description: >-
-        Device drivers, bare-metal SDK and runtime, GCC RISC-V toolchains and the
+        Bare-metal SDK and runtime, GCC RISC-V toolchain and the
         Zephyr RTOS port (planned, approved and delivered on time with a newly
         formed team he mentored) for ECS-DoT, a custom ultra-low-power SoC with a
         RISC-V core and dedicated AI accelerators; plus the CI/CD pipeline on
-        self-hosted GitLab that builds, tests and bakes the SDKs into Docker
+        self-hosted GitLab that builds the SDKs and publishes them as Docker
         images.
       impact: >-
         Enables AI workloads on the ECS-DoT SoC. Zephyr is its second RTOS,
-        after the MbedOS port and the AI-accelerator driver he delivered at
-        A*STAR I²R.
+        after MbedOS, which he ported at A*STAR I²R together with the
+        AI-accelerator driver. He traced random multithreading crashes on ECS-DoT
+        to MbedOS code written for another vendor's CPU, which violates the RISC-V
+        specification, and fixed them with one line of assembly.
 
 - id: ecsdot-boot-agent
   period: "2026 – present"
@@ -37,8 +37,8 @@
     OpenOCD adapter and USB-serial bridge, and drives the boards' power control
     and measurement.
   impact: >-
-    Shipped to customers since 07/2026; JTAG, program upload and serial link
-    debugged and stress-tested.
+    Delivered to customers on development boards since 08/2026, including one
+    now on public sale; JTAG, program upload and serial link stress-tested.
   featured: true
   tags: [industry, consulting, academic]
 
@@ -47,37 +47,40 @@
   title: "Power-management (DVFS) demonstrator for the ECS-DoT SoC"
   context: "EMASS · ECS-DoT development boards"
   description: >-
-    Led the SoC's power-management work: set the goal and scope, designed the
-    protocol between the SoC and its board controller, and diagnosed the key
-    timing error in the clock-change sequence.
+    Led the SoC's power-management work: set the goal and scope, directed the design of the protocol between the SoC
+    and its board controller, and diagnosed the key timing error in the
+    clock-change sequence.
   impact: >-
-    On silicon, core power fell by 71% in low-power mode and 80% with the clock
-    stopped.
+    Software on the SoC can lower its clock and voltage or stop its clock;
+    core power fell by up to 80% on silicon.
   featured: true
   tags: [industry, consulting, academic]
 
 - id: mbedos-ecsdot
-  period: "2020 – 2024"
+  period: "2019 – 2023"
   title: "MbedOS and SDK port to the ECS-DoT RISC-V SoC"
-  context: "A*STAR I²R / NTU · ECS-DoT Edge SoC with AI acceleration"
+  context: "A*STAR I²R · ECS-DoT Edge SoC with AI acceleration"
   description: >-
     Ported the ARM MbedOS 5.12.4 RTOS and its SDK to the ECS-DoT SoC,
-    covering a different CPU core, instruction set, peripherals, memory map and
-    I/O devices. Both the RTOS source code and the SoC were sparsely
-    documented, so the port required extensive debugging with GDB.
+    from simulator to FPGA prototypes to the fabricated
+    chip, across three SoCs with different CPU behaviour, peripherals and memory
+    maps, and diverging MbedOS source trees. Traced random multithreading crashes to MbedOS code written for another
+    vendor's CPU, which violates the RISC-V specification; fixed them with one
+    line of assembly.
   impact: >-
-    Delivered a working RTOS port and board-support package; technology
+    Single-handedly delivered a proof-of-concept RTOS port that booted on real
+    hardware with a working serial driver; technology
     disclosure SWIP-PMEP-2022-31, licensed to EMASS Pte Ltd.
   featured: true
   tags: [industry, consulting, academic]
 
 - id: ai-accelerator-driver
-  period: "2022 – 2023"
+  period: "2019 – 2023"
   title: "AI accelerator Linux kernel driver port to MbedOS on RISC-V"
   context: "A*STAR I²R · ECS-DoT"
   description: >-
-    Ported the AI accelerator's ARM Linux kernel driver to MbedOS on the ECS-DoT
-    RISC-V CPU, adapting the driver to a new operating system, memory map and
+    Ported the AI accelerator's ARM Linux kernel driver, at source level, to MbedOS
+    on RISC-V, starting on an emulator before the chip existed and adapting it to a new operating system, memory map and
     device model.
   impact: >-
     Technology disclosure SWIP-PNVD-2022-33, licensed to EMASS Pte Ltd.
@@ -85,12 +88,13 @@
   tags: [industry, consulting, academic]
 
 - id: ai-accelerator-tracing
-  period: "2022 – 2023"
+  period: "2020 – 2023"
   title: "Tracing the Linux compiler and kernel driver for an AI accelerator"
   context: "A*STAR I²R · ECS-DoT"
   description: >-
-    Built tracing and analysis tooling for the Linux compiler and kernel driver
-    of the AI accelerator.
+    Instrumented the AI accelerator's Linux driver to trace every register
+    access, and its compiler; colleagues used the traces to build bare-metal
+    code that ran on the accelerator and to find bugs in early hardware prototypes.
   impact: >-
     Technology disclosure SWIP-TLCN-2022-32, licensed to EMASS Pte Ltd.
   featured: false
@@ -185,14 +189,17 @@
       title: "GCC compiler backend for a custom non-volatile-memory microcontroller"
 
 - id: nvm-android-boot
-  period: "2012 – 2014"
+  period: "2011 – 2012"
   title: "Non-volatile memory performance and Android boot time"
   context: "Micron · Università di Milano-Bicocca"
   description: >-
     Investigated how the low-level specifications of Micron's non-volatile
     memories influence system performance, measured as Android boot time.
+    Instrumented the Android I/O paths, built custom emulator images and ran
+    the Linux build server.
   impact: >-
-    Delivered under an R&D contract signed directly with Micron.
+    R&D contract signed directly with Micron; led the work up to its mid-project
+    review in September 2012.
   featured: true
   tags: [industry, academic]
 
@@ -201,10 +208,12 @@
   title: "Active Discs Clusters Performance Study (ADCPS)"
   context: "A*STAR DSI, then I²R · funded by Seagate USA"
   description: >-
-    Led a study of the price versus performance of clusters of active discs, hard
-    disks with on-board CPUs that process data locally, using Hadoop benchmarks.
+    Led the project and wrote its Bash and gnuplot tools: they run Hadoop
+    benchmarks on clusters of hard disks with on-board CPUs, and compare any
+    datasets in spider graphs.
   impact: >-
-    Delivered a performance study to Seagate USA.
+    Developed on a small test cluster in Singapore; delivered to Seagate USA
+    for a large cluster on its site.
   featured: true
   tags: [industry, consulting]
 
@@ -228,10 +237,8 @@
   title: "IMUD / Cyber-ADI wireless inertial monitoring device"
   context: "Università di Milano-Bicocca · NOMADIS Lab"
   description: >-
-    Designed and implemented the hardware and software of a long-running,
-    low-power, wireless real-time inertial monitoring device for wireless
-    sensor-network research, including bare-metal assembly and C for
-    microcontrollers, sensors, peripherals and WSN interfaces.
+    Wrote the inertial-sensor firmware of a long-running, low-power, wireless
+    real-time inertial monitoring device for wireless sensor-network research.
   impact: >-
     Used across a number of wireless sensor-network research projects.
   featured: false

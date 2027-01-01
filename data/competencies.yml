@@ -11,8 +11,8 @@ groups:
       - "Linux (Debian, Ubuntu, Mint, Red Hat) on workstations and datacentre servers"
       - "L4 microkernels, MbedOS, Zephyr, RTOS internals and porting"
       - "Linux kernel, memory management and device drivers"
-      - "ZFS and zfs-root workstations and storage servers; IPMI, RAID, GPU servers"
-      - "Secure build systems and export-controlled software licence servers"
+      - "Proxmox/KVM virtualisation, GPU passthrough, ZFS (including root on ZFS), RAID, replication and backup, IPMI"
+      - "Access-restricted build infrastructure; licence servers for export-controlled chip-design software, with yearly audits"
 
   - name: "Languages and toolchains"
     items:

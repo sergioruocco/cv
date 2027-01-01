@@ -3,18 +3,17 @@
   org: "EMASS (an NTU/A*STAR spin-off)"
   location: "Singapore"
   summary: >-
-    End-to-end software for ECS-DoT, an ultra-low-power AI SoC with a RISC-V core
-    and dedicated hardware accelerators. Research and development of the full stack
-    of software and tools — device drivers, RTOS, SDK and toolchains — to
-    compile, optimise and run AI applications on a custom SoC designed and
-    fabricated by the team.
+    System software for ECS-DoT, an ultra-low-power AI SoC with a RISC-V core and
+    dedicated hardware accelerators, designed and fabricated by the team. Built its SDK, toolchain and release
+    pipeline and led its Zephyr RTOS port; now works on board firmware (RP2350, nRF5340) and product demonstrators.
   highlights:
-    - "Planned the port of the Zephyr RTOS to ECS-DoT and, once approved, delivered it on time by training and mentoring a newly formed small team; packages the Zephyr SDK (board support, containers, debug tooling)."
-    - "Develops and releases the bare-metal SDK and runtime of the ECS-DoT ultra-low-power AI SoC; integrates and qualifies the GCC RISC-V cross-toolchains (GCC 7 and GCC 11, x86-64 and arm64 hosts)."
-    - "Targets a RISC-V core with dedicated deep-learning accelerators for edge AI IoT applications."
-    - "Directed the AI-assisted development of the ECS-DoT boot agent, based on the open-source DirtyJTAG firmware, for the Raspberry Pi Pico 2 (RP2350) of the ECS-DoT development boards: it loads RISC-V applications into the SoC over JTAG at power-up, doubles as an OpenOCD adapter and USB-serial bridge, controls board power, and has shipped to customers in tagged releases since 07/2026."
-    - "Directed the AI-assisted fixes and extensions to the OpenOCD DirtyJTAG adapter driver (protocol, bit ordering, multi-adapter selection, reset lines) that drive the SoC's RISC-V debug module; designed the boot agent's companion link to the ECS-DoT runtime for dynamic voltage and frequency scaling and on-board power measurement of AI inference."
-    - "Designed and runs the SDK build-and-release pipeline: a three-tier container hierarchy (Linux devtools, vanilla bare-metal and Zephyr SDKs, per-customer SDK images) on self-hosted GitLab CI with cross-project rebuild cascades, published to GitHub and GitLab registries; regular bare-metal SDK releases since v4.0.0 (04/2026)."
+    - "Planned the port of the Zephyr RTOS to ECS-DoT and, once approved, delivered it on time by training and mentoring a newly formed small team; packaged the Zephyr SDK (board support, containers, debug tooling)."
+    - "Developed, released and maintained the bare-metal SDK and runtime of the ECS-DoT ultra-low-power AI SoC; integrated its GCC 7 RISC-V cross-toolchain (x86-64 and arm64 hosts) and evaluated the move to GCC 11."
+    - "Runs the virtualised Linux servers behind the build pipeline, GPU computing and licensed chip-design tools."
+    - "Directed the AI-assisted development of the ECS-DoT boot agent, based on the open-source DirtyJTAG firmware, for the Raspberry Pi Pico 2 (RP2350) of the ECS-DoT development boards: it loads RISC-V applications into the SoC over JTAG at power-up, doubles as an OpenOCD adapter and USB-serial bridge, and controls board power. Delivered to customers on development boards since 08/2026, including one now on public sale."
+    - "Directed the AI-assisted port of the DirtyJTAG adapter driver to current OpenOCD, with fixes to its protocol, bit ordering, adapter selection and reset lines, to debug the SoC's RISC-V core; directed the design of the boot agent's companion link to the ECS-DoT runtime for dynamic voltage and frequency scaling and on-board measurement of the SoC's core power."
+    - "Keeps the boot-agent firmware a single codebase instead of one fork per board: one image detects its board at start-up and serves two RP2350 development boards; now integrating the externally developed firmware of an nRF5340 (Bluetooth) demonstrator board."
+    - "Designed and ran the SDK build-and-release pipeline: a three-tier container hierarchy (Linux devtools, vanilla bare-metal and Zephyr SDKs, per-customer SDK images) on self-hosted GitLab CI with cross-project rebuild cascades, published to GitHub and GitLab registries; regular bare-metal SDK releases since v4.0.0 (04/2026), each pinning the exact version of every component."
   tags: [academic, industry, consulting]
 
 - period: "04/2024 – 05/2025"
@@ -23,10 +22,10 @@
   location: "Singapore"
   summary: >-
     Kept the ECS-DoT system-software engineering going between A*STAR I²R and
-    EMASS: the first bare-metal SDK and its SPI and camera drivers, used in the
-    hand-gesture recognition demo at Embedded World 2025.
+    EMASS: the first bare-metal SDK and its SPI driver, integrated with the camera
+    drivers and used in the hand-gesture recognition demo at Embedded World 2025.
   highlights:
-    - "Developed the first bare-metal SDK for the ECS-DoT SoC."
+    - "Built the first bare-metal SDK for the ECS-DoT SoC, adapted from an open-source RISC-V SDK."
     - "Completed the bit-bang SPI driver and integrated it with the Arducam camera drivers in the bare-metal SDK; used in the hand-gesture recognition demo shown at Embedded World 2025 (Nuremberg)."
     - "Debugged the SoC's SPI interface with a logic analyser."
   tags: [academic, industry, consulting]
@@ -40,8 +39,9 @@
     RISC-V-based SoC customised with a deep-learning accelerator for
     ultra-low-power edge-IoT applications.
   highlights:
-    - "Delivered the port of ARM MbedOS 5.12.4 and its SDK to the ECS-DoT RISC-V SoC, including CPU core, peripherals, memory map and I/O devices."
-    - "Ported the AI accelerator's ARM Linux kernel driver to MbedOS on the ECS-DoT RISC-V CPU, and traced the Linux compiler and kernel driver for the accelerator."
+    - "Ported ARM MbedOS 5.12.4 and, at source level, the AI accelerator's Linux driver to the new ECS-DoT RISC-V SoC (2019–2023), from software emulators through FPGA prototypes to the fabricated chip, reconciling diverging MbedOS source trees and three SoCs with different CPU behaviour, peripherals and memory maps. MbedOS ran on the FPGA by January 2022, before the chip was fabricated."
+    - "Traced random multithreading crashes on ECS-DoT to MbedOS code written for another vendor's CPU, which violates the RISC-V specification; fixed them with one line of assembly."
+    - "Instrumented the AI accelerator's Linux kernel driver to trace every register access (2020), and its compiler (2023); colleagues used the traces to build bare-metal code that ran on the accelerator and to find bugs in early hardware prototypes."
     - "Containerised the ECS-DoT SDK build with Docker, including OpenOCD and JTAG/USB board access (2023): the starting point of the SDK build-and-release pipeline later run at EMASS."
     - "Contributed to the Edge SoC with AI acceleration technology disclosure (TD2022128) and three software disclosures, all licensed to EMASS Pte Ltd."
   tags: [academic, industry, consulting]
@@ -55,7 +55,7 @@
     solid-state storage and non-volatile memory.
   highlights:
     - "Extended Linux memory management to support non-volatile DIMMs; the work led to an invited collaboration with CERN OpenLab and a talk at CERN OpenLab 2015."
-    - "Led the Active Discs Clusters Performance Study (ADCPS) for Seagate USA (2017–2019): price versus performance of hard disks with on-board CPUs running Hadoop benchmarks locally; completed after the move to I²R."
+    - "Led the Active Discs Clusters Performance Study (ADCPS) for Seagate USA (2017–2019): price versus performance of hard disks with on-board CPUs. Wrote the Bash and gnuplot tools that run the Hadoop benchmarks and compare any datasets in spider graphs, on a small test cluster in Singapore, and delivered them for a large cluster at Seagate. Completed after the move to I²R."
   tags: [academic, industry, consulting]
 
 - period: "04/2007 – 09/2012"
@@ -69,7 +69,7 @@
   highlights:
     - "Principal Investigator and technical lead for UNIMIB in EU ENIAC SMART (€302,400) and TOISE (€556,000), with Micron Italy and STMicroelectronics."
     - "Secured two R&D contracts, with Numonyx and then Micron: the port of GCC to a custom 16-bit microcontroller for phase-change memory chips, and an investigation of how the low-level specifications of non-volatile memories affect Android boot time."
-    - "Project leader of IMUD/Cyber-ADI, a long-running, low-power wireless real-time inertial monitoring device for wireless sensor-network research."
+    - "Firmware engineer for the inertial sensor of IMUD/Cyber-ADI, a long-running, low-power wireless real-time inertial monitoring device for wireless sensor-network research."
     - "Taught graduate Computer Architecture and undergraduate Real-time Embedded Systems."
   tags: [academic, industry, consulting]
 

@@ -12,7 +12,7 @@ groups:
     items:
       - "Linux kernel, memory management and device drivers"
       - "L4 microkernels, Zephyr, MbedOS, RTOS internals and porting"
-      - "Linux (Debian, Ubuntu, Red Hat) on workstations and datacentre servers; ZFS, IPMI, RAID, GPU servers"
+      - "Linux (Debian, Ubuntu, Red Hat) on workstations and datacentre servers; KVM virtualisation, ZFS, RAID, IPMI"
 
   - name: "Languages and toolchains"
     items:
