@@ -19,7 +19,7 @@ groups:
       - "C and assembly; GCC/G++, GDB and the GNU toolchain, native and cross-compiled"
       - "GCC internals and backend development"
       - "Python, Bash, Git; Java (academic research, early 2000s); AI-assisted coding"
-      - "Docker, GitLab CI multi-project pipelines, version-pinned container-based SDK builds"
+      - "Docker, GitLab CI multi-project pipelines, version-pinned container-based SDK builds with reproducible per-customer images"
 
   - name: "Hardware"
     items:

@@ -14,7 +14,7 @@
     - "Directed the AI-assisted port of the DirtyJTAG adapter driver to current OpenOCD, with fixes to its protocol, bit ordering, adapter selection and reset lines, to debug the SoC's RISC-V core; directed the design of the boot agent's companion link to the ECS-DoT runtime for dynamic voltage and frequency scaling and on-board measurement of the SoC's core power."
     - "Keeps the boot-agent firmware a single codebase instead of one fork per board: one image detects its board at start-up and serves two RP2350 development boards; now integrating the externally developed firmware of an nRF5340 (Bluetooth) demonstrator board."
     - "Designed and ran the SDK build-and-release pipeline: a three-tier container hierarchy (Linux devtools, vanilla bare-metal and Zephyr SDKs, per-customer SDK images) on self-hosted GitLab CI with cross-project rebuild cascades, published to GitHub and GitLab registries; regular bare-metal SDK releases since v4.0.0 (04/2026)."
-    - "Designed the manifest system behind it: a release manifest pins the source repositories of each SDK release, and a short declarative file per customer selects the base image and the additional repositories to include, replacing separate Dockerfiles and scripts for each customer."
+    - "Designed the manifest system behind it: a release manifest pins the source repositories of each SDK release, and a short declarative file per customer selects the base image and the additional repositories to include, replacing separate Dockerfiles and scripts for each customer; made the per-customer SDK images reproducible (repeat builds verified byte-identical)."
   tags: [academic, industry, consulting]
 
 - period: "04/2024 – 05/2025"
