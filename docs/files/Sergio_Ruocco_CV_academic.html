@@ -216,8 +216,12 @@ an nRF5340 (Bluetooth) demonstrator board.</li>
 container hierarchy (Linux devtools, vanilla bare-metal and Zephyr SDKs,
 per-customer SDK images) on self-hosted GitLab CI with cross-project
 rebuild cascades, published to GitHub and GitLab registries; regular
-bare-metal SDK releases since v4.0.0 (04/2026), each pinning the exact
-version of every component.</li>
+bare-metal SDK releases since v4.0.0 (04/2026).</li>
+<li>Designed the manifest system behind it: a release manifest pins the
+source repositories of each SDK release, and a short declarative file
+per customer selects the base image and the additional repositories to
+include, replacing separate Dockerfiles and scripts for each
+customer.</li>
 </ul>
 <p><strong>Research Fellow</strong> — School of Computer Science and
 Engineering, Nanyang Technological University (NTU)</p>
@@ -635,6 +639,6 @@ systems; AI accelerators and video-compression hardware.</p>
 reflection; Performance analysis and system tracing; Debugging poorly
 documented hardware and software; Technical leadership, mentoring,
 procurement and project delivery.</p>
-<p class="stamp">Updated 1 January 2027 · git a465b37</p>
+<p class="stamp">Updated 2 January 2027 · git f81b335</p>
 </body>
 </html>
