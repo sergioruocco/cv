@@ -11,6 +11,12 @@
   featured: true
   tags: [academic, industry, consulting]
   overrides:
+    industry:
+      description: >-
+        Developed the SDK, runtime, toolchains, RTOS port and release system (three
+        tiers of Docker images built from version-pinned manifests) to run AI
+        applications on ECS-DoT, an ultra-low-power SoC with a RISC-V core and
+        AI accelerators.
     hft:
       title: "Full software stack, Zephyr RTOS and CI/CD pipeline for the ECS-DoT RISC-V SoC"
       description: >-
@@ -18,8 +24,8 @@
         Zephyr RTOS port (planned, approved and delivered on time with a newly
         formed team he mentored) for ECS-DoT, a custom ultra-low-power SoC with a
         RISC-V core and dedicated AI accelerators; plus the CI/CD pipeline on
-        self-hosted GitLab that builds the SDKs and publishes them as Docker
-        images.
+        self-hosted GitLab that builds the SDKs from version-pinned manifests and
+        publishes them as three tiers of Docker images.
       impact: >-
         Enables AI workloads on the ECS-DoT SoC. Zephyr is its second RTOS,
         after MbedOS, which he ported at A*STAR I²R together with the
